@@ -1,0 +1,46 @@
+<?php
+
+require_once DRUPAL_ROOT . '/includes/common.inc';
+
+spl_autoload_register('psr0_autoloader');
+
+function _psr0_paths_for_name($name) {
+  static $paths = array();
+  if (!isset($paths[$name])) {
+    $paths[$name] = array();
+    if ($path = drupal_get_path('module', $name)) {
+      $module_path = $path;
+    } elseif ($path = drupal_get_path('profile', $name)) {
+      $module_path = $path;
+    } else {
+      return array();
+    }
+    
+    if (file_exists($module_path . '/lib/')) {
+      $paths[$name][] = $module_path . '/lib/';
+    }
+  }
+  return $paths[$name];
+}
+
+
+function psr0_autoloader($fq_class) {
+  $parts = explode('\\', $fq_class, 3);
+  if (count($parts) < 3 || $parts[0] != 'Drupal')
+    return;
+
+  $paths = _psr0_paths_for_name($parts[1]);
+  $file_part = strtr($parts[2], '\\', '/') . '.php';
+  
+  foreach ($paths as $p) {
+    $file = DRUPAL_ROOT . '/' . $p . $file_part;
+    if (file_exists($file)) {
+      require_once $file;
+      return;
+    }
+  }
+}
+
+// Tells Drupal that it has to include this module
+// even before invoking hook_boot().
+function psr0_boot() {}

@@ -1,0 +1,31 @@
+{
+    "name": "benle/html",
+    "authors": [
+        {
+            "name": "DDEV User",
+            "email": "nobody@example.com"
+        }
+    ],
+    "require": {
+        "drupal/ctools": "^1.21",
+        "drupal/options_element": "^1.12",
+        "composer/installers": "^2.3",
+        "drupal/form_builder": "^1.22",
+        "drupal/webform": "^4.27"
+    },
+    "repositories": [{
+        "name": "drupal",
+        "type": "composer",
+        "url": "https://packages.drupal.org/7"
+    }],
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    },
+    "extra": {
+        "installer-paths": {
+            "sites/all/modules/contrib/": "[\"type:drupal-module\"]"
+        }
+    }
+}
