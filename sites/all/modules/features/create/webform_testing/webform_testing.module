@@ -1,0 +1,8 @@
+<?php
+
+/**
+ * @file
+ * Code for the webform-testing-site feature.
+ */
+
+include_once 'webform_testing.features.inc';
