@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'benle/html',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '1698d3cc61714be82f75307fe7e7d1c943b4d09c',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'benle/html' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '1698d3cc61714be82f75307fe7e7d1c943b4d09c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -46,6 +46,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'drupal/features' => array(
+            'pretty_version' => '2.15.0',
+            'version' => '2.15.0.0',
+            'reference' => '7.x-2.15',
+            'type' => 'drupal-module',
+            'install_path' => __DIR__ . '/../../modules/features',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'drupal/form_builder' => array(
             'pretty_version' => '1.22.0',
             'version' => '1.22.0.0',
@@ -64,6 +73,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'drupal/token' => array(
+            'pretty_version' => '1.9.0',
+            'version' => '1.9.0.0',
+            'reference' => '7.x-1.9',
+            'type' => 'drupal-module',
+            'install_path' => __DIR__ . '/../../modules/token',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'drupal/views' => array(
             'pretty_version' => '3.30.0',
             'version' => '3.30.0.0',
@@ -79,6 +97,15 @@
             'reference' => '7.x-4.27',
             'type' => 'drupal-module',
             'install_path' => __DIR__ . '/../../modules/webform',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'drush/drush' => array(
+            'pretty_version' => '6.7.0',
+            'version' => '6.7.0.0',
+            'reference' => '7e17b3aed354eb70c924b61729da829baf7fe1f6',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../drush/drush',
             'aliases' => array(),
             'dev_requirement' => false,
         ),

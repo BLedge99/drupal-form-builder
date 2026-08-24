@@ -1,0 +1,11 @@
+<?php
+
+function webform_js_form_alter(&$form, &$form_state, $form_id) {
+
+  if ($form_id == 'webform_client_form_1') {
+
+    $form['#attached']['js'][] = drupal_get_path('module', 'webform_js') . '/webform_js.js';
+
+  }
+
+}

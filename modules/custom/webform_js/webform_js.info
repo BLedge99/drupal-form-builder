@@ -1,0 +1,5 @@
+name = Webform JS custom module
+description = Custom functionality for Webform.
+core = 7.x
+package = Custom
+dependencies[] = webform

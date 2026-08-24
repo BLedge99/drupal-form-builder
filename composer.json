@@ -11,7 +11,10 @@
         "drupal/options_element": "^1.12",
         "composer/installers": "^2.3",
         "drupal/form_builder": "^1.22",
-        "drupal/webform": "^4.27"
+        "drupal/webform": "^4.27",
+        "drush/drush": "^6.7",
+        "drupal/features": "^2.15",
+        "drupal/token": "^1.9"
     },
     "repositories": [{
         "name": "drupal",
